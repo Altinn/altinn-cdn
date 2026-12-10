@@ -989,7 +989,8 @@
             "orgnr": "974761084",
             "homepage": "https://www.trygderetten.no/",
             "environments": [
-                "tt02"
+                "tt02",
+                "production"
             ]
         },
         "ttd": {
@@ -1114,7 +1115,10 @@
             },
             "orgnr": "942114184",
             "homepage": "https://www.husbanken.no/",
-            "environments": []
+            "environments": [
+                "tt02",
+                "production"
+            ]
         },
         "slf": {
             "name": {
